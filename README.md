@@ -8,9 +8,10 @@ Sou Desenvolvedor Full Stack, com experiência prática no desenvolvimento de ap
 
 
 
-### 💻 Sistemas Web no ar:
+### 💻 Sistemas/Software de autoria própria:
 
 - https://www.uorder.com.br/ - Sistema de gestão de pedidos de restaurante
+- https://riftboost.vercel.app/ - Aplicação Desktop de Otimização do Windows e do League of Legends
 - https://www.techdesk.app.br/ - Sistema de gerenciamento de clientes e chamados
 
 ---
