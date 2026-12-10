@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Full Stack 
 
-Sou desenvolvedor full stack e crio aplicações web de ponta a ponta principalmente com React, Next.js, TypeScript, Node.js. Também com experiência em utilização de bancos de dados SQL ou NoSQL conforme as necessidades do projeto.
+Sou desenvolvedor full stack e crio aplicações web de ponta a ponta com React, Next.js, TypeScript, Node.js. Também com experiência em utilização de bancos de dados SQL ou NoSQL conforme as necessidades do projeto.
 
 
 ### 💻 Projetos que desenvolvi:
