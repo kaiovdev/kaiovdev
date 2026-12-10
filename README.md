@@ -4,11 +4,10 @@
 
 ### Desenvolvedor Full Stack 
 
-Sou Desenvolvedor Full Stack, com experiência prática no desenvolvimento de aplicações web utilizando React, Next.js, TypeScript, Node.js, Express, PostgreSQL, MongoDB, Prisma ORM, APIs REST e Conteinerização Docker. Tenho experiência na criação de sistemas completos, desde a arquitetura e interface até o backend, banco de dados, autenticação e deploy em VPS.
+Sou desenvolvedor full stack e crio aplicações web de ponta a ponta principalmente com React, Next.js, TypeScript, Node.js. Também com experiência em utilização de bancos de dados SQL ou NoSQL conforme as necessidades do projeto.
 
 
-
-### 💻 Sistemas/Software de autoria própria:
+### 💻 Projetos que desenvolvi:
 
 - https://www.uorder.com.br/ - Sistema de gestão de pedidos de restaurante
 - https://riftboost.vercel.app/ - Aplicação Desktop de Otimização do Windows e do League of Legends
@@ -17,7 +16,7 @@ Sou Desenvolvedor Full Stack, com experiência prática no desenvolvimento de ap
 ---
 
 ### 🚀 Minhas Skills
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,mysql,postgresql,mongodb,aws,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,graphql,postgresql,mongodb,docker)](https://skillicons.dev)
 
 ---
 
