@@ -4,10 +4,10 @@
 
 ### Desenvolvedor Full Stack 
 
-Sou desenvolvedor full stack e crio aplicações web de ponta a ponta com React, Next.js, TypeScript, Node.js. Também com experiência em utilização de bancos de dados SQL ou NoSQL conforme as necessidades do projeto.
+Sou desenvolvedor full stack e crio aplicações web de ponta a ponta com React, Next.js, TypeScript, Node.js. Também com experiência em utilização de bancos de dados SQL e NoSQL .
 
 
-### 💻 Projetos que desenvolvi:
+### 💻 Projetos no ar:
 
 - https://www.uorder.com.br/ - Sistema de gestão de pedidos de restaurante
 - https://riftboost.vercel.app/ - Aplicação Desktop de Otimização do Windows e do League of Legends
